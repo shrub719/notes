@@ -151,7 +151,7 @@ Now, to show our inductive step, assume $\exists (p_k, q_k)$ s.t. $\mathcal P (k
 $$
 \begin{align}
 p_{k+1} &= p_k + 2q_k \\\
-q_{k+1} &= p_k + q_k > q_k > k \tag*{(part one!)} \\\
+q_{k+1} &= p_k + q_k > q_k > k \tag{part one!} \\\
 \end{align}
 $$
 
@@ -161,7 +161,7 @@ $$
 &= \left| p_k^2 + 4p_kq_k + 4q_k^2 - 2p_k^2 - 4p_kq_k - 2q_k^2 \right| \\\
 &= |2q_k^2 - p_k^2| \\\
 &= |p_k^2 - 2q_k^2| \\\
-&= 1 \tag*{(part two!)}
+&= 1 \tag{part two!}
 \end{align}
 $$
 
@@ -239,7 +239,7 @@ An ordered field also requires a relation $(X, \leq)$ satisfying these axioms:
 It's time for some hardcore proof work. We'll take $X$ to be an abstract ordered
 field in each proposition.
 
-**Proposition.** $x \cdot 0 = 0 \\ \forall x \in X$.
+**Proposition.** $x \cdot 0 = 0 \\ \forall x \in X$ $(ZM)$
 
 **Proof.**
 
@@ -255,7 +255,7 @@ x \cdot 0 &= 0 \tag{A3} \\\
 \end{align}
 $$
 
-**Proposition.** If $a, b \geq 0 \in X$, then $a \leq b \iff a^2 \leq b^2$
+**Proposition.** If $a, b \geq 0 \in X$, then $a \leq b \iff a^2 \leq b^2$ $(SR)$.
 
 **Proof.** We start by proving it in the $\implies$ direction;
 $a \leq b \implies a^2 \leq b^2$.
@@ -273,28 +273,56 @@ In the other direction, we can prove the contrapositive; $a > b \implies a^2 > b
 
 > Can we?? **TODO**
 
+**Proposition.** $-x = (-1)x$ $(MI)$
+
+**Proof.**
+
+$$
+\begin{align}
+(1 + -1)x &= 1x + (-1)x \tag{A9} \\\
+0x &= 1x + (-1)x \tag{A4} \\\
+0 &= 1x + (-1)x \tag{ZM} \\\
+0 &= x + (-1)x \tag{A7} \\\
+-x &= (-1)x \tag{A4} \\\
+&\hfill \square
+\end{align}
+$$
+
 **Proposition.** The triangle inequality!
 
 $$\forall x, y \in X, |x + y| \leq |x| + |y|$$
 
-**Lemma.** $-x \cdot -x = x \cdot x$. Prove maybe **TODO**??
+**Lemma.** $-x \cdot -x = x \cdot x$ $(MS)$
 
-**Lemma.** $x \leq |x| \; \forall x \in X$ $(*)$.
-
-**Proof.** We will show that the triangle inequality is logically equivalent to our
-lemma.
+**Proof.**
 
 $$
 \begin{align}
-&|x + y| \leq |x| + |y| \\\
-&\iff |x + y|^2 \leq (|x| + |y|)^2 \\\
-&\iff x^2 + 2xy + y^2 \leq x^2 + 2|x||y| + y^2 \\\
-&\iff 2xy \leq 2|x||y| \\\
-&\iff 2xy \leq 2|xy|
+&-x \cdot -x \\\
+&= (-1)x \cdot (-1)x \tag{MI} \\\
+&= (-1) \cdot (-1) \cdot x \cdot x \tag{A6} \\\
+&= (1) \cdot x \cdot x \\\
+&= x \cdot x \tag{A7} \\\
+&\hfill \square
 \end{align}
 $$
 
-which is true by our lemma $(*)$. $\square$
+**Lemma.** $x \leq |x| \; \forall x \in X$ $(ML)$. I'm not going to prove this. Come on.
+
+**Proof.** We will show that the triangle inequality is logically equivalent to our
+lemma $(ML)$.
+
+$$
+\begin{align}
+|x + y| &\leq |x| + |y| \\\
+|x + y|^2 &\leq (|x| + |y|)^2 \tag{SR} \\\
+x^2 + 2xy + y^2 &\leq x^2 + 2|x||y| + y^2 \\\
+2xy &\leq 2|x||y| \\\
+2xy &\leq 2|xy|
+\end{align}
+$$
+
+which is true by $(ML)$. $\square$
 
 **Proposition.** The inverse triangle inequality!
 
@@ -304,9 +332,9 @@ $$\forall u, v \in X, |u| - |v| \leq |u - v|$$
 
 $$
 \begin{align}
-&|x + y| \leq |x| + |y| \\\
-&\implies |u| \leq |u - v| + |v| \\\
-&\implies |u| - |v| \leq |u - v| \\\
+|x + y| &\leq |x| + |y| \\\
+|u| &\leq |u - v| + |v| \\\
+|u| - |v| &\leq |u - v| \\\
 &\hfill \square
 \end{align}
 $$
