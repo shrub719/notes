@@ -20,7 +20,7 @@ For that, we need $\mathbb Z$ to extend $\mathbb N$ with additive inverses (nega
 
 Similarly, $m \cdot x = n$ does not have an $x \in \mathbb Z$ that solves it $\forall m, n \in \mathbb Z$.
 For that, we need $\mathbb Q$ to extend $\mathbb N$ with multiplicative inverses (fractions).
-The rationals are defined as $\left\\{\frac p q, \\ p, q \in \mathbb Z, \\ q \ne 0\right\\}$.
+The rationals are defined as $\left\{\frac p q, \; p, q \in \mathbb Z, \; q \ne 0\right\}$.
 
 Again, $x^m = n$ (when $n > 0$) needs $\mathbb R$ to solve because it provides us with radicals.
 When $n \in \mathbb R$, $x^m = n$ needs $\mathbb C$ to solve because we need complex numbers.
@@ -37,10 +37,10 @@ To nobody's surprise, we're going to prove that root 2 is irrational.
 
 $$
 \begin{align}
-m &= 2k + 1 \\\
-m^2 &= \left(2k+1\right)^2 \\\
-&= 4k^2 + 4k + 1 \\\
-&= 2\left(2k^2 + 2k\right) + 1 \\\
+m &= 2k + 1 \\
+m^2 &= \left(2k+1\right)^2 \\
+&= 4k^2 + 4k + 1 \\
+&= 2\left(2k^2 + 2k\right) + 1 \\
 &\implies m^2 \text{ is odd}
 \end{align}
 $$
@@ -54,9 +54,9 @@ where $p, q \in \mathbb N$ and $p, q$ are coprime.
 
 $$
 \begin{align}
-x^2 &= 2 \\\
-\frac {p^2} {q^2} &= 2 \\\
-p^2 &= 2 q^2 \\\
+x^2 &= 2 \\
+\frac {p^2} {q^2} &= 2 \\
+p^2 &= 2 q^2 \\
 \end{align}
 $$
 
@@ -64,9 +64,9 @@ $p^2$ is even $\implies$ $p$ is even by our lemma, so we can write $p = 2k$.
 
 $$
 \begin{align}
-2q^2 &= p^2 \\\
-2q^2 &= 4k^2 \\\
-q^2 &= 2k^2 \\\
+2q^2 &= p^2 \\
+2q^2 &= 4k^2 \\
+q^2 &= 2k^2 \\
 \end{align}
 $$
 
@@ -103,12 +103,12 @@ We need to get an expression for $|\frac p q - \sqrt 2|$:
 
 $$
 \begin{align}
-\left|p^2 - 2q^2\right| &= 1 \\\
-p^2 - 2q^2 &= \pm 1 \\\
-\frac{p^2}{q^2} - 2 &= \pm \frac 1 {q^2} \\\
-( \frac p q - \sqrt 2 ) ( \frac p q + \sqrt 2 ) &= \pm \frac 1 {q^2} \\\
-\text{(you remember difference} &\text{ of two squares, right?)} \\\
-\frac p q - \sqrt 2 &= \pm \frac 1 { q^2 \left( \frac p q + \sqrt 2 \right)} \\\
+\left|p^2 - 2q^2\right| &= 1 \\
+p^2 - 2q^2 &= \pm 1 \\
+\frac{p^2}{q^2} - 2 &= \pm \frac 1 {q^2} \\
+( \frac p q - \sqrt 2 ) ( \frac p q + \sqrt 2 ) &= \pm \frac 1 {q^2} \\
+\text{(you remember difference} &\text{ of two squares, right?)} \\
+\frac p q - \sqrt 2 &= \pm \frac 1 { q^2 \left( \frac p q + \sqrt 2 \right)} \\
 \left| \frac p q - \sqrt 2 \right| &= \frac 1 { q^2 \left| \frac p q + \sqrt 2 \right| }
 \end{align}
 $$
@@ -128,7 +128,7 @@ $(p_1, q_1) = (1, 1)$. We then iterate on them with these formulae:
 
 $$
 \begin{align}
-p_{n+1} &= p_n + 2q_n \\\
+p_{n+1} &= p_n + 2q_n \\
 q_{n+1} &= p_n + q_n
 \end{align}
 $$
@@ -150,17 +150,17 @@ Now, to show our inductive step, assume $\exists (p_k, q_k)$ s.t. $\mathcal P (k
 
 $$
 \begin{align}
-p_{k+1} &= p_k + 2q_k \\\
-q_{k+1} &= p_k + q_k > q_k > k \tag{part one!} \\\
+p_{k+1} &= p_k + 2q_k \\
+q_{k+1} &= p_k + q_k > q_k > k \tag{part one!} \\
 \end{align}
 $$
 
 $$
 \begin{align}
-&\left|(p_k + 2q_k)^2 - 2(p_k + q_k)^2\right| \\\
-&= \left| p_k^2 + 4p_kq_k + 4q_k^2 - 2p_k^2 - 4p_kq_k - 2q_k^2 \right| \\\
-&= |2q_k^2 - p_k^2| \\\
-&= |p_k^2 - 2q_k^2| \\\
+&\left|(p_k + 2q_k)^2 - 2(p_k + q_k)^2\right| \\
+&= \left| p_k^2 + 4p_kq_k + 4q_k^2 - 2p_k^2 - 4p_kq_k - 2q_k^2 \right| \\
+&= |2q_k^2 - p_k^2| \\
+&= |p_k^2 - 2q_k^2| \\
 &= 1 \tag{part two!}
 \end{align}
 $$
@@ -239,18 +239,18 @@ An ordered field also requires a relation $(X, \leq)$ satisfying these axioms:
 It's time for some hardcore proof work. We'll take $X$ to be an abstract ordered
 field in each proposition.
 
-**Proposition.** $x \cdot 0 = 0 \\ \forall x \in X$ $(ZM)$
+**Proposition.** $x \cdot 0 = 0 \; \forall x \in X$ $(ZM)$
 
 **Proof.**
 
 $$
 \begin{align}
-0 + 0 &= 0 \tag{A3} \\\
-x \cdot 0 &= x \cdot (0 + 0) \\\
-x \cdot 0 &= x \cdot 0 + x \cdot 0 \tag{A9} \\\
-x \cdot 0 + - (x \cdot 0) &= x \cdot 0 + x \cdot 0 + - (x \cdot 0) \tag{A4} \\\
-0 &= x \cdot 0 + 0 \\\
-x \cdot 0 &= 0 \tag{A3} \\\
+0 + 0 &= 0 \tag{A3} \\
+x \cdot 0 &= x \cdot (0 + 0) \\
+x \cdot 0 &= x \cdot 0 + x \cdot 0 \tag{A9} \\
+x \cdot 0 + - (x \cdot 0) &= x \cdot 0 + x \cdot 0 + - (x \cdot 0) \tag{A4} \\
+0 &= x \cdot 0 + 0 \\
+x \cdot 0 &= 0 \tag{A3} \\
 &\hfill \square
 \end{align}
 $$
@@ -279,11 +279,11 @@ In the other direction, we can prove the contrapositive; $a > b \implies a^2 > b
 
 $$
 \begin{align}
-(1 + -1)x &= 1x + (-1)x \tag{A9} \\\
-0x &= 1x + (-1)x \tag{A4} \\\
-0 &= 1x + (-1)x \tag{ZM} \\\
-0 &= x + (-1)x \tag{A7} \\\
--x &= (-1)x \tag{A4} \\\
+(1 + -1)x &= 1x + (-1)x \tag{A9} \\
+0x &= 1x + (-1)x \tag{A4} \\
+0 &= 1x + (-1)x \tag{ZM} \\
+0 &= x + (-1)x \tag{A7} \\
+-x &= (-1)x \tag{A4} \\
 &\hfill \square
 \end{align}
 $$
@@ -298,11 +298,11 @@ $$\forall x, y \in X, |x + y| \leq |x| + |y|$$
 
 $$
 \begin{align}
-&-x \cdot -x \\\
-&= (-1)x \cdot (-1)x \tag{MI} \\\
-&= (-1) \cdot (-1) \cdot x \cdot x \tag{A6} \\\
-&= (1) \cdot x \cdot x \\\
-&= x \cdot x \tag{A7} \\\
+&-x \cdot -x \\
+&= (-1)x \cdot (-1)x \tag{MI} \\
+&= (-1) \cdot (-1) \cdot x \cdot x \tag{A6} \\
+&= (1) \cdot x \cdot x \\
+&= x \cdot x \tag{A7} \\
 &\hfill \square
 \end{align}
 $$
@@ -314,10 +314,10 @@ lemma $(ML)$.
 
 $$
 \begin{align}
-|x + y| &\leq |x| + |y| \\\
-|x + y|^2 &\leq (|x| + |y|)^2 \tag{SR} \\\
-x^2 + 2xy + y^2 &\leq x^2 + 2|x||y| + y^2 \\\
-2xy &\leq 2|x||y| \\\
+|x + y| &\leq |x| + |y| \\
+|x + y|^2 &\leq (|x| + |y|)^2 \tag{SR} \\
+x^2 + 2xy + y^2 &\leq x^2 + 2|x||y| + y^2 \\
+2xy &\leq 2|x||y| \\
 2xy &\leq 2|xy|
 \end{align}
 $$
@@ -332,9 +332,9 @@ $$\forall u, v \in X, |u| - |v| \leq |u - v|$$
 
 $$
 \begin{align}
-|x + y| &\leq |x| + |y| \\\
-|u| &\leq |u - v| + |v| \\\
-|u| - |v| &\leq |u - v| \\\
+|x + y| &\leq |x| + |y| \\
+|u| &\leq |u - v| + |v| \\
+|u| - |v| &\leq |u - v| \\
 &\hfill \square
 \end{align}
 $$
@@ -370,7 +370,7 @@ inside the set itself.
 Another way to put it is that if you have a least upper bound $H = \sup S$, if you 
 try to pick a lower upper bound $H' < H$, $\exists x \in S: x > H$.
 
-**Example.** Consider the set $S = \\{x \in \mathbb Q: 0 < x \land x^2 < 2 \\}$.
+**Example.** Consider the set $S = \{x \in \mathbb Q: 0 < x \land x^2 < 2 \}$.
 It's definitely bounded; $0 < x < 2 \; \forall x \in S$. Its infimum is $0$;
 its supremum isn't actually *in* the rationals, and there is no maximum element;
 you just get closer and closer to $\sqrt 2$.
@@ -395,7 +395,7 @@ $H$ being an upper bound. $\square$ (You're going to get *really* tired of these
 "trivial" proofs).
 
 Let's go back to our set $S$, but in the reals this time:
-$\\{ x \in \mathbb R: 0 < x \land x^2 < 2 \\}$.
+$\{ x \in \mathbb R: 0 < x \land x^2 < 2 \}$.
 
 **Proposition.** $(\sup S)^2 = 2$
 
@@ -410,8 +410,8 @@ Let's set $(M')^2 < 2$ and see if we get anything.
 
 $$
 \begin{align}
-M^2 + \frac {2M + 1} n &< 2 \\\
-\frac {2M + 1} n &< 2 - M^2 \\\
+M^2 + \frac {2M + 1} n &< 2 \\
+\frac {2M + 1} n &< 2 - M^2 \\
 n &> \frac {2M + 1} {2 - M^2}
 \end{align}
 $$
@@ -430,8 +430,8 @@ Let's set $(M')^2 > 2$ and see if we get anything. $(\times 2 \text{ combo!})$.
 
 $$
 \begin{align}
-M^2 - \frac {2M} n &> 2 \\\
-M^2 - 2 &> \frac {2M} n \\\
+M^2 - \frac {2M} n &> 2 \\
+M^2 - 2 &> \frac {2M} n \\
 n &> \frac {2M} {M^2 - 2}
 \end{align}
 $$
@@ -448,11 +448,11 @@ That's enough about the square root of $2$.
 
 A reminder on intervals because why not: 
 $$
-a, b \notin (a, b) \\\
+a, b \notin (a, b) \\
 a, b \in [a, b]
 $$
 
-**Definition.** For a given $a \in \mathbb R, \epsilon > 0$, the $\epsilon$-neighbourhood
-of $a$ is the set $\\{x \in \mathbb R: a - \epsilon < x < a + \epsilon\\}$,
-or equivalently $(a - \epsilon, a + \epsilon)$ or $|x - a| < \epsilon$.
+**Definition.** For a given $a \in \mathbb R, \epsilon > 0$, the *$\epsilon$-neighbourhood*
+of $a$ is the set $\{x \in \mathbb R: a - \epsilon < x < a + \epsilon\}$,
+or equivalently $(a - \epsilon, a + \epsilon)$ or $\{x \in \mathbb R: |x - a| < \epsilon\}$.
 
