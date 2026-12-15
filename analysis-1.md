@@ -75,7 +75,7 @@ then they cannot be coprime; and so, there is no unique expression of the soluti
 to $x^2 = 2$ as a fraction $\frac p q$. $\square$ (idk how to do the contradiction symbol).
 
 > This proof is pretty clearly generalisable to all $\sqrt p$ of primes, since
-that's where our lemma applies. From there though, I don't know you would prove
+that's where our lemma applies. From there though, I don't know how you would prove
 the irrationality of other non-square numbers.
 
 ## If not, then oh well
