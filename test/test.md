@@ -18,3 +18,6 @@ $$
 2. **Commutavity**.
 
 2. **Commutavity**. Fuck that.
+
+**Theorem.** 
+
